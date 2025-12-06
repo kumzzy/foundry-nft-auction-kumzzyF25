@@ -1,0 +1,49 @@
+{
+  "transactions": [
+    {
+      "hash": "0xbb5e749ed828288015dbe6a3eb1c015764e396b578eb7a9a932ba74d8f71924d",
+      "transactionType": "CALL",
+      "contractName": null,
+      "contractAddress": "0x98711751238c33314fc59ab504f7d91eb5e2755b",
+      "function": "withdrawBid(uint256)",
+      "arguments": [
+        "1"
+      ],
+      "transaction": {
+        "from": "0x19ba258066805327a824451088eb9ab1ab5c10e2",
+        "to": "0x98711751238c33314fc59ab504f7d91eb5e2755b",
+        "gas": "0x1281e",
+        "value": "0x0",
+        "input": "0x0eaaf4c80000000000000000000000000000000000000000000000000000000000000001",
+        "nonce": "0x3",
+        "chainId": "0xaa36a7"
+      },
+      "additionalContracts": [],
+      "isFixedGasLimit": false
+    }
+  ],
+  "receipts": [
+    {
+      "status": "0x1",
+      "cumulativeGasUsed": "0xf65faa",
+      "logs": [],
+      "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "type": "0x2",
+      "transactionHash": "0xbb5e749ed828288015dbe6a3eb1c015764e396b578eb7a9a932ba74d8f71924d",
+      "transactionIndex": "0x52",
+      "blockHash": "0xab584d8c592fe375769071a3552d7805279b60d5dc4af2fa7ed9589fcb21854f",
+      "blockNumber": "0x953826",
+      "gasUsed": "0xca7a",
+      "effectiveGasPrice": "0x10078e",
+      "from": "0x19ba258066805327a824451088eb9ab1ab5c10e2",
+      "to": "0x98711751238c33314fc59ab504f7d91eb5e2755b",
+      "contractAddress": null
+    }
+  ],
+  "libraries": [],
+  "pending": [],
+  "returns": {},
+  "timestamp": 1764996876639,
+  "chain": 11155111,
+  "commit": "7d7671f"
+}
